@@ -35,11 +35,16 @@ int main()
 
     //find a val at set//
 
-    auto it = st.find(8);
-    if(it != st.end())
-        cout << *it << nl;
-    else 
-        cout << "NOT FOUND" << nl;
+    // auto it = st.find(8);
+    // if(it != st.end())
+    //     cout << *it << nl;
+    // else 
+    //     cout << "NOT FOUND" << nl;
+
+    // auto it = st.lower_bound(2);
+    auto it = st.upper_bound(4);
+
+    cout << *it << nl;
 
     
 
